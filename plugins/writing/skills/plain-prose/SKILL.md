@@ -17,8 +17,9 @@ reread it or open the code, rewrite it.
 `writing:humanizer` looks for AI tells. This skill looks for compression. A string can
 pass one and fail the other, so run both: this one first, then `humanizer`.
 
-**Repo overlay.** If the repo has its own `plain-prose` (or docs style) skill
-under `.claude/skills/`, read it too. It carries the house rules this file
+**Repo overlay.** If the repo has its own `plain-prose` skill under
+`.claude/skills/`, or a house style skill for its docs (such as `docs-style`),
+read it too. It carries the house rules this file
 can't: product terms, a tool that extracts the prose, which surfaces are
 sentences and which are labels. Where the two disagree, the repo's wins.
 
