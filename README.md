@@ -94,8 +94,4 @@ run `/plugin marketplace update rommapp-skills`.
 
 ## Contributing
 
-See [AGENTS.md](AGENTS.md). Validate before every commit:
-
-```bash
-claude plugin validate .
-```
+See [CONTRIBUTING.md](CONTRIBUTING.md).
