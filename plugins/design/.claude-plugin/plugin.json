@@ -1,0 +1,11 @@
+{
+  "name": "design",
+  "description": "Design direction within an existing system, and an audit for generic LLM-made UI patterns.",
+  "author": {
+    "name": "rommapp",
+    "url": "https://github.com/rommapp"
+  },
+  "homepage": "https://github.com/rommapp/agent-skills",
+  "repository": "https://github.com/rommapp/agent-skills",
+  "license": "MIT"
+}
