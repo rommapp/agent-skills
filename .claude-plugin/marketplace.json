@@ -1,0 +1,30 @@
+{
+  "name": "rommapp-skills",
+  "description": "Shared Claude Code skills for rommapp repositories: review, writing, design and planning.",
+  "owner": {
+    "name": "rommapp",
+    "url": "https://github.com/rommapp"
+  },
+  "plugins": [
+    {
+      "name": "review",
+      "source": "./plugins/review",
+      "description": "Security audit of a diff, the pre-PR gauntlet, the code polish pass, and working through review-bot threads."
+    },
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Plain prose rules for compressed text, and the vendored humanizer for AI tells."
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Design direction within an existing system, and an audit for generic LLM-made UI patterns."
+    },
+    {
+      "name": "planning",
+      "source": "./plugins/planning",
+      "description": "Interview-first scoping of wide changes, and reading Greptile's knowledge base."
+    }
+  ]
+}

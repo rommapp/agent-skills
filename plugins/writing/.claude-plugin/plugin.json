@@ -1,0 +1,10 @@
+{
+  "name": "writing",
+  "description": "Plain prose rules for compressed text, and the vendored humanizer for AI tells.",
+  "author": {
+    "name": "rommapp",
+    "url": "https://github.com/rommapp"
+  },
+  "homepage": "https://github.com/rommapp/agent-skills",
+  "repository": "https://github.com/rommapp/agent-skills"
+}
