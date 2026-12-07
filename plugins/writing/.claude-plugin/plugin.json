@@ -6,5 +6,6 @@
     "url": "https://github.com/rommapp"
   },
   "homepage": "https://github.com/rommapp/agent-skills",
-  "repository": "https://github.com/rommapp/agent-skills"
+  "repository": "https://github.com/rommapp/agent-skills",
+  "license": "MIT"
 }

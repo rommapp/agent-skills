@@ -88,6 +88,10 @@ Plugins carry no `version`, so every commit to `main` is a new version, and
 repos with `autoUpdate` pick it up in the background. Contributors without it
 run `/plugin marketplace update rommapp-skills`.
 
+## License
+
+[MIT](LICENSE). `humanizer` keeps its upstream MIT license in its own folder.
+
 ## Contributing
 
 See [AGENTS.md](AGENTS.md). Validate before every commit:
