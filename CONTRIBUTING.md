@@ -1,8 +1,11 @@
 # Contributing to agent-skills
 
 Thanks for helping improve the skills rommapp repos share. This project follows
-the [code of conduct](CODE_OF_CONDUCT.md), and security issues go through
-[SECURITY.md](SECURITY.md), not public issues.
+the org's
+[code of conduct](https://github.com/rommapp/.github/blob/main/CODE_OF_CONDUCT.md),
+and security issues go through its
+[security policy](https://github.com/rommapp/.github/blob/main/SECURITY.md), not
+public issues.
 
 ## Before you start
 
